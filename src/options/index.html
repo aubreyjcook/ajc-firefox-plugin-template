@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Page Marker options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Page Marker options</h1>
+      <p>The label and color are stored with the add-on and used the next time you mark a page.</p>
+      <form id="settings">
+        <label>
+          Label
+          <input id="label" name="label" type="text" required maxlength="40" />
+        </label>
+        <label>
+          Color
+          <input id="color" name="color" type="color" />
+        </label>
+        <button type="submit">Save</button>
+        <p id="status" role="status"></p>
+      </form>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

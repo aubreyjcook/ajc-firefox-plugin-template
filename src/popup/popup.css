@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+}
+
+body {
+  width: 280px;
+  margin: 0;
+  padding: 16px;
+  background: #f7f5f0;
+  color: #1c1b22;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #1c1b22;
+    color: #f7f5f0;
+  }
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+#tab-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+#status {
+  min-height: 1.4em;
+  margin: 0 0 12px;
+  color: #5c574e;
+  font-size: 13px;
+}
+
+@media (prefers-color-scheme: dark) {
+  #status {
+    color: #c8c2b4;
+  }
+}
+
+button {
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #ffcc00;
+  color: #1c1b22;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0c000;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+a {
+  color: inherit;
+}
